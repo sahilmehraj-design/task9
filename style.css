@@ -1,0 +1,100 @@
+/* Import font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+
+:root {
+  --accent: #ff6a00;
+  --accent2: #ff0080;
+  --light-bg: #fffdf8;
+  --card-bg: #ffffff;
+  --shadow: rgba(0, 0, 0, 0.1);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--light-bg);
+  color: #333;
+}
+
+/* Glowing gradient button */
+.btn-glow {
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  border: none;
+  color: white;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 30px;
+  box-shadow: 0 4px 20px rgba(255, 106, 0, 0.3);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.btn-glow:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 30px rgba(255, 0, 128, 0.4);
+}
+
+/* Spinner glow */
+.custom-spinner {
+  color: var(--accent2);
+  width: 3rem;
+  height: 3rem;
+  box-shadow: 0 0 20px rgba(255, 0, 128, 0.3);
+  animation: pulse 1.5s infinite;
+}
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.2); opacity: 0.6; }
+}
+
+/* Table styling */
+.table-styled {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px var(--shadow);
+}
+.table-styled thead {
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  color: white;
+}
+.table-styled tbody tr {
+  transition: background 0.2s;
+}
+.table-styled tbody tr:hover {
+  background: rgba(255, 106, 0, 0.08);
+}
+
+/* Delete button */
+.btn-delete {
+  background: transparent;
+  border: 1px solid var(--accent2);
+  padding: 4px 10px;
+  border-radius: 20px;
+  color: var(--accent2);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.btn-delete:hover {
+  background: var(--accent2);
+  color: white;
+}
+
+/* Form card */
+.form-card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  box-shadow: 0 8px 30px var(--shadow);
+}
+.form-card label {
+  font-weight: 600;
+}
+.form-card input[type="text"],
+.form-card input[type="number"] {
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  padding: 8px 12px;
+}
+.form-card input[type="text"]:focus,
+.form-card input[type="number"]:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 8px rgba(255, 106, 0, 0.3);
+}

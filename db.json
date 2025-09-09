@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "title": "Supercar",
+      "body": "Fastest electric car in 2025"
+    },
+    {
+      "id": "2",
+      "title": "Eiffel Tower",
+      "body": "Iconic landmark in Paris"
+    },
+    {
+      "id": "3",
+      "title": "Football",
+      "body": "World’s most popular sport"
+    },
+    {
+      "id": "4",
+      "title": "Moon Landing",
+      "body": "First in 1969 by Apollo 11"
+    }
+  ]
+}
